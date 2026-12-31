@@ -287,3 +287,34 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* PHA_2 */
+/* Mặc định: điện thoại */
+.header-inner {
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Từ 768px: header nằm ngang, 2 thẻ một hàng */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* Từ 1024px: 3 thẻ một hàng */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 31%;
+  }
+}
